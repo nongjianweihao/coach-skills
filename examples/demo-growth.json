@@ -1,0 +1,35 @@
+{
+  "example_only": true,
+  "learner": "虚构学员B",
+  "sport": "跳绳",
+  "measurement": {
+    "item": "单摇",
+    "duration_seconds": 60,
+    "unit": "次",
+    "condition": "相同测量方式",
+    "points": [
+      {
+        "date": "2026-09-03",
+        "value": 106
+      },
+      {
+        "date": "2026-09-10",
+        "value": 121
+      },
+      {
+        "date": "2026-09-17",
+        "value": 116
+      },
+      {
+        "date": "2026-09-24",
+        "value": 134
+      }
+    ]
+  },
+  "observations": [
+    {
+      "date": "2026-09-24",
+      "observation": "练习时能够主动调整手腕节奏，后半程出现几次停顿。"
+    }
+  ]
+}
