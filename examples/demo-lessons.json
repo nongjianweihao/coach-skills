@@ -1,0 +1,51 @@
+{
+  "example_only": true,
+  "learner": "虚构学员A",
+  "opening_balance": "4",
+  "reported_balance": "3",
+  "entries": [
+    {
+      "id": "h1",
+      "kind": "historical_consume",
+      "delta": "-1",
+      "affects_balance": false,
+      "service_date": "2026-08-15"
+    },
+    {
+      "id": "c1",
+      "kind": "consume",
+      "delta": "-1",
+      "affects_balance": true,
+      "service_date": "2026-10-10"
+    },
+    {
+      "id": "c2",
+      "kind": "consume",
+      "delta": "-1",
+      "affects_balance": true,
+      "service_date": "2026-10-17"
+    },
+    {
+      "id": "r1",
+      "kind": "reversal",
+      "delta": "1",
+      "affects_balance": true,
+      "service_date": null,
+      "reverses_id": "c2"
+    },
+    {
+      "id": "p1",
+      "kind": "pending",
+      "delta": "0",
+      "affects_balance": false,
+      "service_date": "2026-10-24"
+    },
+    {
+      "id": "a1",
+      "kind": "absent",
+      "delta": "0",
+      "affects_balance": false,
+      "service_date": "2026-10-31"
+    }
+  ]
+}

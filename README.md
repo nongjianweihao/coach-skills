@@ -1,2 +1,35 @@
-# coach-skills
-Open agent skills for sports coaches: student reports, training insights, and parent communication. 教练智能技能库。
+# Coach Skills｜教练智能技能库
+
+**让每一位体育教练，都能用 AI 把真实训练记录变成专业、可信、家长看得懂的成果。**
+
+免费开源、可组合、品牌可自定义，不绑定某个 AI 或教学管理平台。首发 v0.1 为早期试用版。
+
+## 3 分钟开始
+1. 下载本仓库（Code → Download ZIP）。
+2. 在支持 Agent Skills 的客户端导入 `skills/coach-report-intelligence`；不支持时，把相关 SKILL.md 和 references 文件交给能读文件的 AI。
+3. 上传你有权使用的学员训练记录（建议先用脱敏数据），输入：“帮我生成一份家长能看懂的阶段成长报告，自主选择合适的视觉和结构。”
+4. 核对事实和最终成品后，由教练决定是否发送。
+
+也可以先用 [虚构示例](examples/demo-lessons.json) 练习。无需连接教练搭档。
+
+## 首发能力
+| Skill | 适用任务 |
+| --- | --- |
+| [学员成长报告](skills/coach-report-intelligence/SKILL.md) | 单次、月度、阶段、专项、体测、竞赛、年度、课时、班级报告；自行选择图文、PDF、网页或长图 |
+| [课时核对](skills/lesson-audit/SKILL.md) | 购买、赠课、消课、缺席、冲销、余额和实际日期 |
+| [成长分析](skills/learner-growth/SKILL.md) | 真实进步、波动、技术与体能分析、下一阶段训练建议 |
+| [家长沟通](skills/parent-communication/SKILL.md) | 课后反馈、训练意愿、续课、课堂边界、阶段建议 |
+
+第一项是独立主入口，其余是可以单独使用的专门能力。可按场景组合；安装方式和文件生成能力依客户端而异，暂未验证所有平台。
+
+## 为什么不是模板？
+同一组事实可以面向孩子、家长、教练和财务分别呈现。Skill 规定证据、专业判断和验收，不规定固定版式。AI 不能为了好看而编造数据，也不能保证训练结果。
+
+## 关于教练搭档
+本项目源于体育教练的真实教学需求。免费 Skill 可独立使用；若你希望长期管理学员、课时、课堂和成长档案，可了解 [教练搭档](https://coach.edwise.top)。使用本技能不需要注册、提交学员数据或购买产品。
+
+## 反馈
+欢迎在 Issues 分享：你的训练场景、用过的 AI、生成结果是否可用、哪一步耗时、是否愿意再次使用。请不要提交真实儿童姓名、照片、家长对话、联系方式、内部账单或凭据。
+详见 [试用与反馈](docs/adoption.md)、[质量与隐私](skills/coach-report-intelligence/references/qa.md)。
+
+License: MIT. 早期版本；不提供医疗诊断、财务真实性保证或自动对外发送。
